@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-cohere
+langchain-google-genai
+langgraph
+chromadb
+duckduckgo-search
+tavily-python
+pydantic
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+aiofiles
